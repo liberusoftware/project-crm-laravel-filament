@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use Liberu\CRM\LeadCapture\Models\Lead;
+use App\Models\Lead;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 class LeadFactory extends Factory

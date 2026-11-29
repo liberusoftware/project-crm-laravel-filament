@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use Liberu\CRM\MarketingResources\Models\SocialMediaPost;
+use App\Models\SocialMediaPost;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 class SocialMediaPostFactory extends Factory

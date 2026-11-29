@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\MarketingResources\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
+use App\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
