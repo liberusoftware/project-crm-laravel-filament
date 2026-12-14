@@ -9,7 +9,7 @@ use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
-use Liberu\Foundation\Organizations\Filament\App\Resources\TeamMemberResource\Pages\ListTeamMembers;
+use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamMemberResource\Pages\ListTeamMembers;
 use Liberu\Foundation\Organizations\Services\TeamManagementService;
 use Liberu\Foundation\RolesPermissions\Enums\Role;
 use Livewire\Livewire;

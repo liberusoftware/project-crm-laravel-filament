@@ -12,7 +12,7 @@ use Liberu\CRM\AdvertisingFilament\App\Resources\CampaignResource;
 use Liberu\CRM\Core\Filament\App\Resources\SsoConnectionResource;
 use Liberu\CRM\CustomerSelfServiceFilament\App\Resources\PortalAccessLogResource;
 use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource;
-use Liberu\Foundation\Organizations\Filament\App\Resources\TerritoryResource;
+use Liberu\CRM\TerritoriesAndOwnership\Filament\App\Resources\TerritoryResource;
 use Spatie\Permission\Models\Role as SpatieRole;
 use Tests\TestCase;
 

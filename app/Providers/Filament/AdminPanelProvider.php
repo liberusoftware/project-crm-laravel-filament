@@ -29,13 +29,12 @@ use Liberu\CRM\WhiteLabel\Support\ThemeColors;
 use Liberu\Foundation\AnalyticsCoreFilament\Pages\ReportCustomizer;
 use Liberu\Foundation\IdentityFilament\Resources\UserResource as FoundationUserResource;
 use Liberu\Foundation\Localization\Http\Middleware\SetLocale;
-use Liberu\Foundation\Organizations\Filament\App\Resources\TeamRoleResource;
-use Liberu\Foundation\Organizations\Filament\Resources\TeamBackupResource;
-use Liberu\Foundation\Organizations\Filament\Resources\TeamResource;
+use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamRoleResource;
+use Liberu\Foundation\OrganizationsFilament\Resources\TeamBackupResource;
+use Liberu\Foundation\OrganizationsFilament\Resources\TeamResource;
 use Liberu\Foundation\Organizations\Models\Team;
 use Liberu\Foundation\OrganizationsFilament\Resources\TeamResource as FoundationTeamResource;
 use Liberu\Foundation\RolesPermissionsFilament\Resources\RoleResource;
-use Liberu\Foundation\SettingsFilament\Admin\Pages\ManageGeneralSettings;
 use Liberu\Foundation\SettingsFilament\SettingsFilamentPlugin;
 
 class AdminPanelProvider extends PanelProvider
@@ -72,7 +71,6 @@ class AdminPanelProvider extends PanelProvider
                 FoundationTeamResource::registerRoutes($panel);
                 FoundationUserResource::registerRoutes($panel);
                 ReportCustomizer::registerRoutes($panel);
-                ManageGeneralSettings::registerRoutes($panel);
             })
             ->tenant(Team::class, ownershipRelationship: 'team')
             ->navigation(fn (): bool => Filament::getTenant() !== null)

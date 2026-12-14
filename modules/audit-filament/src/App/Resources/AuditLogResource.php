@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Liberu\Foundation\AuditFilament\App\Resources;
 
 
-use Liberu\Foundation\Organizations\Filament\App\Resources\TeamRoleLogResource;
+use Liberu\Foundation\OrganizationsFilament\App\Resources\TeamRoleLogResource;
 use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ListAuditLogs;
 use Liberu\Foundation\AuditFilament\App\Resources\AuditLogResource\Pages\ViewAuditLog;
 use Liberu\CRM\Core\Filament\Concerns\EnforcesResourcePermissions;

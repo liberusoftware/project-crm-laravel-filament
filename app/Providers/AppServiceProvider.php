@@ -25,9 +25,6 @@ use Liberu\CRM\Core\Console\Commands\FreshDatabaseCommand;
 use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\CRM\Core\Observers\AuditObserver;
 use Liberu\CRM\Core\Support\SsoLogoutState;
-use Liberu\CRM\LeadCapture\Models\Lead;
-use Liberu\CRM\MarketingResources\Console\Commands\PublishScheduledPosts;
-use Liberu\CRM\MarketingResources\Console\Commands\UpdatePostAnalytics;
 use Liberu\CRM\SalesWorkspace\Models\Deal;
 use Liberu\CRM\SalesWorkspace\Models\Opportunity;
 use Liberu\Foundation\ModuleManager\ModuleDiscovery;
@@ -69,10 +66,8 @@ class AppServiceProvider extends ServiceProvider
                 CloneTeam::class,
                 ImportTeam::class,
                 NotifyOverdueTasks::class,
-                PublishScheduledPosts::class,
                 RestoreTeam::class,
                 SendReminders::class,
-                UpdatePostAnalytics::class,
             ]);
         }
 
@@ -119,7 +114,7 @@ class AppServiceProvider extends ServiceProvider
         }
 
         // Audit core tenant models. Never observe AuditLog itself -> infinite recursion.
-        foreach ([Contact::class, Deal::class, Lead::class, Opportunity::class, Task::class] as $model) {
+        foreach ([Contact::class, Deal::class, Opportunity::class, Task::class] as $model) {
             $model::observe(AuditObserver::class);
         }
     }

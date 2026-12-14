@@ -9,7 +9,7 @@ use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\TerritoriesAndOwnership\Models\Territory;
-use Liberu\Foundation\Organizations\Filament\App\Resources\TerritoryResource\Pages\ViewTerritory;
+use Liberu\CRM\TerritoriesAndOwnership\Filament\App\Resources\TerritoryResource\Pages\ViewTerritory;
 use Livewire\Livewire;
 use Tests\TestCase;
 
