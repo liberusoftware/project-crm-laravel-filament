@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Campaigns;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\Campaigns\Actions\CreateCampaign;
 use Liberu\CRM\Campaigns\Actions\RecordCampaignEvent;
 use Liberu\CRM\Campaigns\Queries\CampaignQuery;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class CampaignsModuleTest extends TestCase

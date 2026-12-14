@@ -18,7 +18,7 @@ it('lets a super_admin view resources even with no permissions generated', funct
     $user = User::factory()->create();
     $team = Team::factory()->create(['user_id' => $user->id]);
     setPermissionsTeamId($team->id);
-    Role::firstOrCreate(['name' => 'super_admin', 'guard_name' => 'web', 'team_id' => $team->id]);
+    Role::findOrCreate('super_admin', 'web');
     $user->assignRole('super_admin');
     $user->unsetRelation('roles');
 

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\Campaigns\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 /** @property int $team_id @property int $campaign_id @property string $type @property float $value */
 final class CampaignEvent extends Model

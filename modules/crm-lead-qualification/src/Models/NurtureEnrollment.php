@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\LeadQualification\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 final class NurtureEnrollment extends Model
 {

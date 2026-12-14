@@ -2,10 +2,10 @@
 
 namespace Liberu\CRM\ChatAndBots\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 class ChatMessage extends Model
 {

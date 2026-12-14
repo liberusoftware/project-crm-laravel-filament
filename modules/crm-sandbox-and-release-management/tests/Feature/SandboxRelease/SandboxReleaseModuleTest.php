@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Tests\Feature\SandboxRelease;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\SandboxAndReleaseManagement\Actions\CreateChangeset;
@@ -14,6 +13,7 @@ use Liberu\CRM\SandboxAndReleaseManagement\Actions\RollbackChangeset;
 use Liberu\CRM\SandboxAndReleaseManagement\Actions\ValidateChangeset;
 use Liberu\CRM\SandboxAndReleaseManagement\Models\ReleaseDeployment;
 use Liberu\CRM\SandboxAndReleaseManagement\Models\ReleaseSnapshot;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class SandboxReleaseModuleTest extends TestCase

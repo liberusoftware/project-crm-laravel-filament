@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\AccountPlanning\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 /**
  * @property string $kind

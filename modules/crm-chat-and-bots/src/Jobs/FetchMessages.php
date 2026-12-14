@@ -2,14 +2,14 @@
 
 namespace Liberu\CRM\ChatAndBots\Jobs;
 
-use Liberu\CRM\ServiceAgent\Actions\Helpdesk\CreateTicketFromEmail;
-use Liberu\CRM\ServiceAgent\Actions\Helpdesk\CreateTicketFromWhatsApp;
-use Liberu\Foundation\Integrations\Services\MessageService;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Bus\Dispatchable;
 use Illuminate\Queue\InteractsWithQueue;
 use Illuminate\Queue\SerializesModels;
+use Liberu\CRM\ServiceAgent\Actions\Helpdesk\CreateTicketFromEmail;
+use Liberu\CRM\ServiceAgent\Actions\Helpdesk\CreateTicketFromWhatsApp;
+use Liberu\Foundation\Integrations\Services\MessageService;
 
 class FetchMessages implements ShouldQueue
 {

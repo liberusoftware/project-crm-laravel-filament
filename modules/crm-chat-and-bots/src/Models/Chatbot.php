@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\ChatAndBots\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 class Chatbot extends Model
 {

@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Memberships;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\Memberships\Actions\ChangeGrantStatus;
 use Liberu\CRM\Memberships\Actions\CreatePlan;
 use Liberu\CRM\Memberships\Actions\GrantAccess;
 use Liberu\CRM\Memberships\Models\MembershipResource;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class MembershipsModuleTest extends TestCase

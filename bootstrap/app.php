@@ -1,17 +1,17 @@
 <?php
 
-use Liberu\CRM\Core\Http\Middleware\Authenticate;
-use Liberu\CRM\SaasPackaging\Http\Middleware\EnsureBillingAccess;
-use Liberu\CRM\Core\Http\Middleware\RedirectIfAuthenticated;
-use Liberu\Foundation\ApplicationCore\Http\Middleware\SecurityHeaders;
-use Liberu\Foundation\Organizations\Http\Middleware\SetPermissionsTeamContext;
-use Liberu\Foundation\Organizations\Http\Middleware\SetTenantContext;
-use Liberu\CRM\Telephony\Http\Middleware\VerifyTwilioRequest;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 use Illuminate\Support\Facades\Route;
+use Liberu\CRM\Core\Http\Middleware\Authenticate;
+use Liberu\CRM\Core\Http\Middleware\RedirectIfAuthenticated;
+use Liberu\CRM\SaasPackaging\Http\Middleware\EnsureBillingAccess;
+use Liberu\CRM\Telephony\Http\Middleware\VerifyTwilioRequest;
+use Liberu\Foundation\ApplicationCore\Http\Middleware\SecurityHeaders;
 use Liberu\Foundation\Localization\Http\Middleware\SetLocale;
+use Liberu\Foundation\Organizations\Http\Middleware\SetPermissionsTeamContext;
+use Liberu\Foundation\Organizations\Http\Middleware\SetTenantContext;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(

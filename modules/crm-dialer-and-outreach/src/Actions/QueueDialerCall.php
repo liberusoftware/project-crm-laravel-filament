@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DialerAndOutreach\Actions;
 
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Facades\Validator;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\CRM\DialerAndOutreach\Models\DialerCall;
 use Liberu\CRM\DialerAndOutreach\Models\DialerList;
 use Liberu\CRM\DialerAndOutreach\Queries\ContactCallHistory;

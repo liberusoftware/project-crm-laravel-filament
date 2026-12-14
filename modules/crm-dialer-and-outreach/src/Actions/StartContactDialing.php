@@ -4,17 +4,17 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DialerAndOutreach\Actions;
 
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use App\Models\User;
-use Liberu\Foundation\Organizations\Support\AccessContext;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Validator;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\CRM\DialerAndOutreach\Models\DialerCall;
 use Liberu\CRM\DialerAndOutreach\Models\DialerList;
 use Liberu\CRM\DialerAndOutreach\Queries\ContactCallHistory;
 use Liberu\CRM\DialerAndOutreach\Services\DialerPolicy;
 use Liberu\CRM\Telephony\Models\TelephonySettings;
+use Liberu\Foundation\Organizations\Support\AccessContext;
 
 final class StartContactDialing
 {

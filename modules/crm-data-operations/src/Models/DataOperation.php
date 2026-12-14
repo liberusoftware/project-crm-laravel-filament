@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DataOperations\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 /**
  * @property int $team_id

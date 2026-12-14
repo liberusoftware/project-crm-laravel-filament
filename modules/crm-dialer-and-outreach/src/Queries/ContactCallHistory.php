@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DialerAndOutreach\Queries;
 
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Carbon\CarbonInterface;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\DB;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 
 final class ContactCallHistory
 {

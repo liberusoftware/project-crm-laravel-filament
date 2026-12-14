@@ -2,14 +2,13 @@
 
 namespace Liberu\CRM\ChatAndBots\Models;
 
-
-use Liberu\CRM\Core\Models\CrmContact as Contact;
 use App\Models\User;
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 class LiveChat extends Model
 {

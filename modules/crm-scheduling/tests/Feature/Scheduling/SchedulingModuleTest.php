@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Scheduling;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Validation\ValidationException;
@@ -12,6 +11,7 @@ use Liberu\CRM\Scheduling\Actions\ChangeBookingStatus;
 use Liberu\CRM\Scheduling\Actions\CreateBooking;
 use Liberu\CRM\Scheduling\Actions\CreateSchedulingLink;
 use Liberu\CRM\Scheduling\Models\Booking;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class SchedulingModuleTest extends TestCase

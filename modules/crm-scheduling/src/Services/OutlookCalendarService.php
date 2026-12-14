@@ -2,11 +2,10 @@
 
 namespace Liberu\CRM\Scheduling\Services;
 
-
-use Illuminate\Database\Eloquent\Model;
-use Liberu\Foundation\Integrations\Services\CalendarService;
-use Liberu\CRM\Activities\Models\Task;
 use DateTime;
+use Illuminate\Database\Eloquent\Model;
+use Liberu\CRM\Activities\Models\Task;
+use Liberu\Foundation\Integrations\Services\CalendarService;
 use Microsoft\Graph\Graph;
 use Microsoft\Graph\Model\DateTimeTimeZone;
 use Microsoft\Graph\Model\Event;

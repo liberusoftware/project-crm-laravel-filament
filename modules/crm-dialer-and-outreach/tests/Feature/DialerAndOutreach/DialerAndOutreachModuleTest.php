@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Tests\Feature\DialerAndOutreach;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\ConnectionException;
@@ -18,6 +17,7 @@ use Liberu\CRM\DialerAndOutreach\Actions\RetryDialerCall;
 use Liberu\CRM\DialerAndOutreachLivewire\DialerAndOutreachLivewireServiceProvider;
 use Liberu\CRM\DialerAndOutreachLivewire\Livewire\DialerDashboard;
 use Liberu\CRM\Telephony\Models\TelephonySettings;
+use Liberu\Foundation\Organizations\Models\Team;
 use Livewire\Livewire;
 use Symfony\Component\HttpKernel\Exception\HttpException;
 use Tests\TestCase;

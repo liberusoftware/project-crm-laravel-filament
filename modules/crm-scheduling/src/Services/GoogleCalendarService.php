@@ -2,10 +2,9 @@
 
 namespace Liberu\CRM\Scheduling\Services;
 
-
 use Illuminate\Database\Eloquent\Model;
-use Liberu\Foundation\Integrations\Services\CalendarService;
 use Liberu\CRM\Activities\Models\Task;
+use Liberu\Foundation\Integrations\Services\CalendarService;
 
 class GoogleCalendarService implements CalendarService
 {

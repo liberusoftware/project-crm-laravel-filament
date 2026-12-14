@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Segmentation;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\Segmentation\Actions\CreateAudience;
@@ -14,6 +13,7 @@ use Liberu\CRM\Segmentation\Actions\UpdateAudience;
 use Liberu\CRM\Segmentation\Models\Audience;
 use Liberu\CRM\Segmentation\Models\AudienceMember;
 use Liberu\CRM\Segmentation\Models\BehaviorEvent;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class SegmentationModuleTest extends TestCase

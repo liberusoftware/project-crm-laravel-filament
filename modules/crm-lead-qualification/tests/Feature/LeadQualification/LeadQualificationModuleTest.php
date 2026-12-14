@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Tests\Feature\LeadQualification;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\LeadQualification\Actions\RecordQualificationEvent;
 use Liberu\CRM\LeadQualification\Actions\ScoreLead;
 use Liberu\CRM\LeadQualification\Actions\UpsertLead;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class LeadQualificationModuleTest extends TestCase

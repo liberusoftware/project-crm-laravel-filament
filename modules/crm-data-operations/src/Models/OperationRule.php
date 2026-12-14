@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DataOperations\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 final class OperationRule extends Model
 {

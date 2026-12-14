@@ -28,6 +28,7 @@ use Liberu\Foundation\ModuleManagerFilament\Pages\ModuleManagement;
 use Liberu\Foundation\Organizations\Models\Team;
 use Liberu\Foundation\RolesPermissions\Enums\Role;
 use Spatie\Permission\Models\Role as SpatieRole;
+use Spatie\Permission\PermissionRegistrar;
 
 it('covers AppServiceProvider factory fallback and module management gate', function () {
     $fallback = Factory::resolveFactoryName('App\\Models\\NonExistentModelForFactoryTest');
@@ -213,7 +214,7 @@ it('covers all methods and branches of App\\Models\\User', function () {
     $tables = config('permission.table_names');
     $morphKey = config('permission.column_names.model_morph_key');
     $teamKey = config('permission.column_names.team_foreign_key');
-    $roleKey = app(\Spatie\Permission\PermissionRegistrar::class)->pivotRole;
+    $roleKey = app(PermissionRegistrar::class)->pivotRole;
     DB::table($tables['model_has_roles'])->insert([
         $roleKey => $adminRole->id,
         'model_type' => $user->getMorphClass(),

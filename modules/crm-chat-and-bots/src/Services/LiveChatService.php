@@ -2,12 +2,12 @@
 
 namespace Liberu\CRM\ChatAndBots\Services;
 
-use Liberu\CRM\ChatAndBots\Models\ChatMessage;
-use Liberu\CRM\Core\Models\CrmContact as Contact;
-use Liberu\CRM\ChatAndBots\Models\LiveChat;
 use Carbon\Carbon;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\Auth;
+use Liberu\CRM\ChatAndBots\Models\ChatMessage;
+use Liberu\CRM\ChatAndBots\Models\LiveChat;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 
 class LiveChatService
 {

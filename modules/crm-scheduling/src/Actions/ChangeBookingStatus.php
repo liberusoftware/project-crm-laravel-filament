@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Liberu\CRM\Scheduling\Actions;
 
 use Illuminate\Support\Carbon;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 use Liberu\CRM\Scheduling\Events\BookingChanged;
 use Liberu\CRM\Scheduling\Models\Booking;

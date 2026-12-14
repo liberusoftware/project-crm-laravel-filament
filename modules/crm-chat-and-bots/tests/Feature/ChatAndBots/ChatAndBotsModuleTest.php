@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Tests\Feature\ChatAndBots;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\ChatAndBots\Actions\CreateChatBot;
 use Liberu\CRM\ChatAndBots\Actions\HandoffChatSession;
 use Liberu\CRM\ChatAndBots\Actions\StartChatSession;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class ChatAndBotsModuleTest extends TestCase

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Tests\Feature\PredictiveModels;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\CRM\PredictiveModels\Actions\DetectDrift;
@@ -13,6 +12,7 @@ use Liberu\CRM\PredictiveModels\Actions\RegisterPredictiveModel;
 use Liberu\CRM\PredictiveModels\Filament\Resources\PredictionResource;
 use Liberu\CRM\PredictiveModels\Models\ModelDrift;
 use Liberu\CRM\PredictiveModels\Models\Prediction;
+use Liberu\Foundation\Organizations\Models\Team;
 use Tests\TestCase;
 
 final class PredictiveModelsModuleTest extends TestCase

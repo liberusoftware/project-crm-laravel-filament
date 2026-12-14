@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\Memberships\Models;
 
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Model;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 /** @property int $team_id @property int $member_id @property string $status */
 final class MembershipGrant extends Model
