@@ -41,11 +41,11 @@
   },
   "liberusoftware/affiliate-core": {
     "path": "modules/affiliate-core",
-    "reference": "5602bc50887224f8efe40d61c24a08e5c1433e5f",
+    "reference": "2cf27d4ba94b0263b87a1a1a2a953a22f2915eff",
     "repository": "https://github.com/liberusoftware/module-affiliate-core",
-    "source_signature": "0e47cffc6133a020676d0bbbf85924ed26113f45409030131f4c028179468de6",
-    "source_tree": "1c347598cb8160f23120bbac5fbdecbb910bb510",
-    "version": "1.0.3"
+    "source_signature": "652851dae56a56e9ac8114e0420f30cc19685c3e5e225aa207a72f32c0e26137",
+    "source_tree": "352bb80b5298b4bc643745b2e63c4efa32c251b6",
+    "version": "1.0.4"
   },
   "liberusoftware/analytics-contracts": {
     "path": "modules/analytics-contracts",
@@ -81,11 +81,11 @@
   },
   "liberusoftware/analytics-core-livewire": {
     "path": "modules/analytics-core-livewire",
-    "reference": "8f0070985cb3a3d70e362dae07392263cdcb5cfa",
+    "reference": "2c15ded07b73f28c252b8301a57814669e380174",
     "repository": "https://github.com/liberusoftware/module-analytics-core-livewire",
-    "source_signature": "cdcb68b0d370b0e57473b9121f36bddaa2f1fa7d70e7e8b811054328f726d9d6",
-    "source_tree": "0243e3441ec38346c9319de7a7435d7105972363",
-    "version": "1.0.5"
+    "source_signature": "2a2c64b2327a357ee23bf067d5ae5fd6f4b6e3dbe23bc310f5e6e99bd54d55b0",
+    "source_tree": "0f78efcfcaf45b80fb141ff3962d741dd37f6ef6",
+    "version": "1.0.6"
   },
   "liberusoftware/analytics-google": {
     "path": "modules/analytics-google",
@@ -433,11 +433,11 @@
   },
   "liberusoftware/import-export-filament": {
     "path": "modules/import-export-filament",
-    "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
+    "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
     "repository": "https://github.com/liberusoftware/module-import-export-filament",
-    "source_signature": "580005649a9949a1b93c6382e26ee6a9f2f6bba9f2653f01ea823741d9b7d028",
-    "source_tree": "3138c58489790141b4fc69d871c5e6c7549cfcee",
-    "version": "1.0.7"
+    "source_signature": "47a3b3a9f4dc270da3cf53d09a8163a9af4a9f8522dcd9e74c59ca2c3f183ea3",
+    "source_tree": "58d099dc4fb4dd9055d00518be4573fc564255f1",
+    "version": "1.0.8"
   },
   "liberusoftware/import-export-livewire": {
     "path": "modules/import-export-livewire",
@@ -593,11 +593,11 @@
   },
   "liberusoftware/module-crm-account-planning": {
     "path": "modules/crm-account-planning",
-    "reference": "845fc727ef163704d3aa6b398a142703a846aca6",
+    "reference": "5b72cd5cdd09038d3d3013c013916b5a64677373",
     "repository": "https://github.com/liberusoftware/module-crm-account-planning",
-    "source_signature": "4c95b877d6205151dfc8055d868a46081490da8673b46585888a73e465efcdda",
-    "source_tree": "7a0bd85a7865eb516e63cad3abeeea45756df307",
-    "version": "1.1.1"
+    "source_signature": "4b25d4152b571c1a3c12a6bbb4cc0573a3a5bdd388a19d8d805fbd467edc3744",
+    "source_tree": "d3bca2712bc3df51e13c6f4b72469f66450cd2c9",
+    "version": "1.1.2"
   },
   "liberusoftware/module-crm-account-planning-api": {
     "path": "modules/module-crm-account-planning-api",
@@ -945,11 +945,11 @@
   },
   "liberusoftware/module-crm-campaigns": {
     "path": "modules/crm-campaigns",
-    "reference": "826134d99d6af0a34b4ddb229063474074f509f3",
+    "reference": "e8efa061f7437eade61cae5b84829fda3a23b723",
     "repository": "https://github.com/liberusoftware/module-crm-campaigns",
-    "source_signature": "17a046132fe143a67a9bf32e7955ded1beb3e1b7900886eb62a3e8dcabb0b36f",
-    "source_tree": "784933cbb1f0dfa817d2c46b8a24c47779eb548f",
-    "version": "1.1.1"
+    "source_signature": "a7686caf4b66750e3d831262abd6a31c256211c594b8aba21292d5cd66f13237",
+    "source_tree": "034445ce665a5bde02aa4f7816ee5ef11b3333f7",
+    "version": "1.1.2"
   },
   "liberusoftware/module-crm-campaigns-api": {
     "path": "modules/module-crm-campaigns-api",
@@ -1073,11 +1073,11 @@
   },
   "liberusoftware/module-crm-chat-and-bots": {
     "path": "modules/crm-chat-and-bots",
-    "reference": "f7197cff16e13a33b39f3d785d926fbfab584c4a",
+    "reference": "d5c8312dd99cefb53f2d7f00465c6a907f6a2701",
     "repository": "https://github.com/liberusoftware/module-crm-chat-and-bots",
-    "source_signature": "5cd4b24c202aa5c70caa8d6edd08a4497310e43ec082e5a9841f7c48da78b486",
-    "source_tree": "4a09f0f734b73ea8bc0b2c9f4be99f7aa44a894c",
-    "version": "1.1.1"
+    "source_signature": "c0af9741a32cf9616d15baa563217bda7bd02153a2ca632f674721c9d519ca0b",
+    "source_tree": "3a28e233f455e95ca1c642abfff89d3940b8fa5a",
+    "version": "1.1.2"
   },
   "liberusoftware/module-crm-chat-and-bots-api": {
     "path": "modules/module-crm-chat-and-bots-api",
@@ -1617,11 +1617,11 @@
   },
   "liberusoftware/module-crm-data-operations": {
     "path": "modules/crm-data-operations",
-    "reference": "f741f3507dc7ba2a2b349295f4147c2d4e9c979a",
+    "reference": "748c83b358b91571a09d031271953087b44be414",
     "repository": "https://github.com/liberusoftware/module-crm-data-operations",
-    "source_signature": "4322fbc2781cd417ba573ddedc9ce15e704b72daa7b429fd45b53d9770b23884",
-    "source_tree": "4134f9481c8dc58776bec159ce4998e99c9d3e2d",
-    "version": "1.0.1"
+    "source_signature": "db8edc75818959e9e9488fd2d83da2d98cef8f604f53e4e88e2efba89ecf46eb",
+    "source_tree": "3832582af0247b643a29cca48828fb1e18641892",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-data-operations-api": {
     "path": "modules/crm-data-operations-api",
@@ -1681,11 +1681,11 @@
   },
   "liberusoftware/module-crm-dialer-and-outreach": {
     "path": "modules/crm-dialer-and-outreach",
-    "reference": "60a382bdbf8a255cf6ee0036e3863c1edca6a35c",
+    "reference": "977b0efbb75f92e8d54dfb1d63f603a053f18ab2",
     "repository": "https://github.com/liberusoftware/module-crm-dialer-and-outreach",
-    "source_signature": "c915b68c033073d69f770b81fa8d0cf85206478b8b858694589b663305ad1ca7",
-    "source_tree": "817e8c70fddea5acce6e6b164f33139922538630",
-    "version": "1.2.1"
+    "source_signature": "9fcaa69f04f1065f717eef503322dcbe9c1aec284b067cd5c0edb2c4db73ea84",
+    "source_tree": "ae9c4db9f80e91088013ef6e0dd9b13573973211",
+    "version": "1.2.2"
   },
   "liberusoftware/module-crm-dialer-and-outreach-api": {
     "path": "modules/module-crm-dialer-and-outreach-api",
@@ -2161,11 +2161,11 @@
   },
   "liberusoftware/module-crm-lead-qualification": {
     "path": "modules/crm-lead-qualification",
-    "reference": "47b68f11bd19b2094b2dae402d046832ec9fc3f2",
+    "reference": "6b92374a62341c17947967e98aabcfc87ffc5ab2",
     "repository": "https://github.com/liberusoftware/module-crm-lead-qualification",
-    "source_signature": "7f530138976b0fa474c8524a257b311212577d83a9c6cabfcbfacc629accc168",
-    "source_tree": "e588980830fe57d9017ca87e1fe2578f383d9f54",
-    "version": "1.0.1"
+    "source_signature": "7d8cfe0e7195f787b519a49d8f89a64145878957657a6d66d8372f3e9014ff71",
+    "source_tree": "5341671a16f8718422c706dc41bdeb7757a6035c",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-lead-qualification-api": {
     "path": "modules/crm-lead-qualification-api",
@@ -2353,11 +2353,11 @@
   },
   "liberusoftware/module-crm-memberships": {
     "path": "modules/crm-memberships",
-    "reference": "8f6925b446ca6a3bd9bc90f9f49573db21d09191",
+    "reference": "9109abf2eb28d9f457e3c72d8b017b3c34331bf1",
     "repository": "https://github.com/liberusoftware/module-crm-memberships",
-    "source_signature": "06baf2c6ccbb73010e82d49870aae9f951aee72e870112c6cc9c24e467476c58",
-    "source_tree": "7206d8946f428214cecb1e4b516b55aa00919b9b",
-    "version": "1.0.1"
+    "source_signature": "45b1406cb85b3bf5338620aee1f1cdcaa1009958cde3efc3c5fe086b50c9b296",
+    "source_tree": "ff4db26dc343606c9608549bf3be97864f6aef96",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-memberships-api": {
     "path": "modules/crm-memberships-api",
@@ -2577,11 +2577,11 @@
   },
   "liberusoftware/module-crm-predictive-models": {
     "path": "modules/crm-predictive-models",
-    "reference": "b5ee98aa687cf2ea620ff972bc13ec9ad31fae99",
+    "reference": "558300caac6f1e7565fe31d0fca5078e40a8ddc3",
     "repository": "https://github.com/liberusoftware/module-crm-predictive-models",
-    "source_signature": "b78a55d8a2398c0badeb758680167af8d526e8b85f4b4282ea7d309ea5669f00",
-    "source_tree": "88dfb2a345a733d964e046086af1c512e49d8ac8",
-    "version": "1.0.1"
+    "source_signature": "fc4f608f775ffbe0ad9123c809528e248860d7bfe318e86e74e2bd7a0c3cabd9",
+    "source_tree": "2cdb06f9f40ef8da166e06b899bd3aa0792effb7",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-predictive-models-api": {
     "path": "modules/crm-predictive-models-api",
@@ -3033,11 +3033,11 @@
   },
   "liberusoftware/module-crm-sales-engagement-api": {
     "path": "modules/crm-sales-engagement-api",
-    "reference": "6d58cff301a2d1e336475b5a7fd7e96ceed9402f",
+    "reference": "805969a6b921f52e87af19ec765b962928f835a9",
     "repository": "https://github.com/liberusoftware/module-crm-sales-engagement-api",
-    "source_signature": "405558fbd4a68d5bed4892f30074c0d8f3d65dd6d75877ba30aa6b3822324bd8",
-    "source_tree": "df61a249885f667545553ff4974b41e5930931db",
-    "version": "1.1.1"
+    "source_signature": "cc131c71a4264f0e66ab7bd5b191dbfd6f347615fcdf4573d4dda407601f727e",
+    "source_tree": "0f87ca66ff308b11e8ac00daf2a00dbdf8e1ed9e",
+    "version": "1.1.2"
   },
   "liberusoftware/module-crm-sales-engagement-filament": {
     "path": "modules/crm-sales-engagement-filament",
@@ -3121,11 +3121,11 @@
   },
   "liberusoftware/module-crm-sandbox-and-release-management": {
     "path": "modules/crm-sandbox-and-release-management",
-    "reference": "ddad4dce4cfc42bd370e67f58453724a1b28b0e5",
+    "reference": "e6a8a948776b257af8376e1d3a615e8040b3a472",
     "repository": "https://github.com/liberusoftware/module-crm-sandbox-and-release-management",
-    "source_signature": "a52fd3065e70665ef3122a3901519e9322c51a16ebf7ed0d8750ce6d0c43f3c5",
-    "source_tree": "4f91f14986167eeab9bed158c58b2d3f47856230",
-    "version": "1.0.1"
+    "source_signature": "e1d58fa59d9eef510f46333a0051e7269f0fe427b7b11572c9773db0b15a43c7",
+    "source_tree": "34e2148baa8424756c08a0a747354f363c8570eb",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-sandbox-and-release-management-api": {
     "path": "modules/crm-sandbox-and-release-management-api",
@@ -3153,11 +3153,11 @@
   },
   "liberusoftware/module-crm-scheduling": {
     "path": "modules/crm-scheduling",
-    "reference": "1a1889753e1e1416b6253f173af50f5333d80163",
+    "reference": "61e9b274b8e1e2fce4a145eb751109816bc18b6a",
     "repository": "https://github.com/liberusoftware/module-crm-scheduling",
-    "source_signature": "a9f8f04da2a8d4f8617c1e71d97c4b8ea0a237da13cd1fcdb6e49e7efd067ac6",
-    "source_tree": "590eafdd399c6eaacbe28b32c43c2b6de73cf017",
-    "version": "1.0.1"
+    "source_signature": "2bb058537bbd688afde183411182179567ce93aa0e44a0b357f1b07d275bb783",
+    "source_tree": "c9c7f771354ca3e1e706cea9983340791a2cf5de",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-scheduling-api": {
     "path": "modules/crm-scheduling-api",
@@ -3217,11 +3217,11 @@
   },
   "liberusoftware/module-crm-segmentation": {
     "path": "modules/crm-segmentation",
-    "reference": "9b810daf66d6f5be0d4d2ce03a233a92f61e9a73",
+    "reference": "5ad0cb6cefd025d9aa6cbc61a7fb625c7bf7f620",
     "repository": "https://github.com/liberusoftware/module-crm-segmentation",
-    "source_signature": "a89356c5a35b452754cd6cde0379359f0b6fe48d4416c5673be195606240fd81",
-    "source_tree": "2d388147452a00e7b912d4276307097dc15adbeb",
-    "version": "1.0.1"
+    "source_signature": "3298401bcb79f5bfe6ad7d49018e86ecfaffd8e1b246279fd9349533b2d1158d",
+    "source_tree": "cd896a0b8f2d1a0bfd9a96224501d3f24c93bfaa",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-segmentation-api": {
     "path": "modules/crm-segmentation-api",
@@ -3257,11 +3257,11 @@
   },
   "liberusoftware/module-crm-service-agent-api": {
     "path": "modules/crm-service-agent-api",
-    "reference": "e62e43d9b7930a12548dc738e7a3ed71147a5bd2",
+    "reference": "9b2d0a5065da8c3fb725d28ec391f6f6e9b15305",
     "repository": "https://github.com/liberusoftware/module-crm-service-agent-api",
-    "source_signature": "2c4485427f072b2a3a5deaabd46e31a1da1823933172b8284ef4e667d2cff361",
-    "source_tree": "7d0f2bf0df4c4038ce946b13f7ce8ded7f3a5991",
-    "version": "1.1.1"
+    "source_signature": "975a7e7e1f39a8c1a11afc0ab92095d57ecee2e477b170287d632e0e5cf7409f",
+    "source_tree": "bf7dae60e4383ddead2eed8fe88996d0fe4480f0",
+    "version": "1.1.2"
   },
   "liberusoftware/module-crm-service-agent-filament": {
     "path": "modules/crm-service-agent-filament",
@@ -3441,11 +3441,11 @@
   },
   "liberusoftware/module-crm-unified-conversations": {
     "path": "modules/crm-unified-conversations",
-    "reference": "25a26990f0037052b2e27bce2bf49575edc835ac",
+    "reference": "d19de0d8ca7bf8925d7be7c08823dbb48ae4576b",
     "repository": "https://github.com/liberusoftware/module-crm-unified-conversations",
-    "source_signature": "4c853aa8b8f41a6d9608094f9a2c8e19db3a0429988f0a5da8b05f6b568956a4",
-    "source_tree": "c75deb3023b3adf7ea2491087021bd7f3cbbb1a3",
-    "version": "1.0.1"
+    "source_signature": "1ebcb28b17064d2d00b40d78adae93bac5f96db79e2e7ece361ae23d14cc60c2",
+    "source_tree": "6f3981bda218e71e9061bd87b2433dce13817e5d",
+    "version": "1.0.2"
   },
   "liberusoftware/module-crm-unified-conversations-api": {
     "path": "modules/crm-unified-conversations-api",
@@ -3857,11 +3857,11 @@
   },
   "liberusoftware/roles-permissions-filament": {
     "path": "modules/roles-permissions-filament",
-    "reference": "7419d7a9bdb9989b5b9868076734f4b360142588",
+    "reference": "9c1b3169586277a6be4a02db19a2452f130e9ea2",
     "repository": "https://github.com/liberusoftware/module-roles-permissions-filament",
-    "source_signature": "75dcfdaaeb67bc9ea075c17163afb75ba4ec4f4a2762cc53ba9c40f5aac2171f",
-    "source_tree": "898e9bdddf31c2677b1b66c97403b4cedd5ffb59",
-    "version": "1.8.1"
+    "source_signature": "0ab25c77e85ac1c6c7ad7d3fa2d874c730f0264160f2db9a2b3dd46130b2564f",
+    "source_tree": "8abaab2af7ce425429d5c78ef5b9d0876c4818de",
+    "version": "1.8.2"
   },
   "liberusoftware/roles-permissions-livewire": {
     "path": "modules/roles-permissions-livewire",
