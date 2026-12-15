@@ -11,7 +11,7 @@ WORKDIR /app
 
 # Install required extensions for composer install
 ADD --chmod=0755 https://github.com/mlocati/docker-php-extension-installer/releases/latest/download/install-php-extensions /usr/local/bin/
-RUN install-php-extensions intl sockets zip
+RUN apk add --no-cache git && install-php-extensions intl sockets zip
 
 # Install Composer
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
@@ -149,10 +149,10 @@ COPY --chown=${USER}:${USER} --from=composer-deps /app/vendor ./vendor
 # Copy composer files (needed for autoloader generation)
 COPY --chown=${USER}:${USER} composer.json composer.lock ./
 
-# Copy application code first so autoloader can resolve all files
-COPY --chown=${USER}:${USER} . .
+# Copy Composer-installed modules/themes first, then overlay the repository-owned sources
 COPY --chown=${USER}:${USER} --from=composer-deps /app/modules ./modules
 COPY --chown=${USER}:${USER} --from=composer-deps /app/themes ./themes
+COPY --chown=${USER}:${USER} . .
 
 # The Vite manifest is intentionally ignored by Git; build and copy all hashed
 # assets into the image so production Blade views can resolve CSS and JS.

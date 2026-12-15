@@ -43,7 +43,9 @@ jobs:
         run: composer install --no-interaction --prefer-dist --no-scripts
 
       - name: Restore tracked package sources
-        run: git restore --source=HEAD --worktree -- modules
+        run: |
+          git restore --source=HEAD --worktree -- modules
+          git clean -fd -- modules
 
       - name: Rebuild the autoloader and discover packages
         run: composer dump-autoload --no-interaction --optimize

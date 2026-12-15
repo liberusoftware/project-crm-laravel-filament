@@ -6,7 +6,7 @@ namespace Database\Factories;
 
 use App\Models\AdvertisingAccount;
 use App\Models\Campaign;
-use App\Models\Team;
+use Liberu\Foundation\Organizations\Models\Team;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**

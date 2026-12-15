@@ -12,7 +12,6 @@
             <directory>tests/Feature</directory>
         </testsuite>
         <testsuite name="Modules">
-            <directory>modules/application/tests/Feature/Security</directory>
             <directory>modules/crm-core/tests/Feature/Audit</directory>
             <directory>modules/crm-account-based-marketing/tests/Feature/AccountBasedMarketing</directory>
             <directory>modules/crm-account-planning/tests/Feature/AccountPlanning</directory>

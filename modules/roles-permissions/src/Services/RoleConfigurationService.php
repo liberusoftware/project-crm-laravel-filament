@@ -7,6 +7,7 @@ namespace Liberu\Foundation\RolesPermissions\Services;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\ValidationException;
@@ -103,18 +104,36 @@ final class RoleConfigurationService
     private function audit(User $actor, ?Model $team, SpatieRole $role, string $event, array $changes): void
     {
         // Preserve a null platform scope instead of invoking the model's tenant-stamping hook.
-        DB::table('audit_logs')->insert([
+        $actionName = ($team === null ? 'platform.role_' : 'team.role_').$event;
+        if (Schema::hasColumn('audit_logs', 'event')) {
+            DB::table('audit_logs')->insert([
+                'user_id' => $actor->getKey(),
+                'team_id' => $team?->getKey(),
+                'event' => $actionName,
+                'auditable_type' => $role->getMorphClass(),
+                'auditable_id' => $role->getKey(),
+                'old_values' => isset($changes['before']) ? json_encode($changes['before'], JSON_THROW_ON_ERROR) : null,
+                'new_values' => json_encode($changes['after'] ?? $changes, JSON_THROW_ON_ERROR),
+                'ip_address' => request()->ip() ?? '0.0.0.0',
+                'user_agent' => request()->userAgent(),
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+
+            return;
+        }
+
+        $row = [
             'user_id' => $actor->getKey(),
-            'team_id' => $team?->getKey(),
-            'event' => ($team === null ? 'platform.role_' : 'team.role_').$event,
-            'auditable_type' => $role->getMorphClass(),
-            'auditable_id' => $role->getKey(),
-            'old_values' => isset($changes['before']) ? json_encode($changes['before'], JSON_THROW_ON_ERROR) : null,
-            'new_values' => json_encode($changes['after'] ?? $changes, JSON_THROW_ON_ERROR),
+            'action' => $actionName,
+            'description' => json_encode(['role' => $role->name, 'changes' => $changes], JSON_THROW_ON_ERROR),
             'ip_address' => request()->ip() ?? '0.0.0.0',
-            'user_agent' => request()->userAgent(),
             'created_at' => now(),
             'updated_at' => now(),
-        ]);
+        ];
+        if (Schema::hasColumn('audit_logs', 'team_id')) {
+            $row['team_id'] = $team?->getKey();
+        }
+        DB::table('audit_logs')->insert($row);
     }
 }

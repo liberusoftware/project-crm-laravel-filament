@@ -61,6 +61,7 @@ jobs:
     - name: Restore tracked package sources
       run: |
         git restore --source=HEAD --worktree -- modules
+        git clean -fd -- modules
         composer dump-autoload --no-interaction --optimize
 
     - name: Generate application key

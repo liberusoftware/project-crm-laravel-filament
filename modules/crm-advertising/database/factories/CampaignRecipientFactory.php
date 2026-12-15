@@ -7,7 +7,7 @@ namespace Database\Factories;
 use App\Models\CampaignRecipient;
 use App\Models\Contact;
 use App\Models\MarketingCampaign;
-use App\Models\Team;
+use Liberu\Foundation\Organizations\Models\Team;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 class CampaignRecipientFactory extends Factory
