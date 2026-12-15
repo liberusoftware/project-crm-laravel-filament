@@ -57,11 +57,11 @@
   },
   "liberusoftware/analytics-core": {
     "path": "modules/analytics-core",
-    "reference": "3e40afe8e69d0e876fcefa57fbe17e58e7745d77",
+    "reference": "a9abaa680283355fd899f87a69d3654923834877",
     "repository": "https://github.com/liberusoftware/module-analytics-core",
-    "source_signature": "20206754ae36ac09ab2060476fe4b7a4d5c583532e9279ef3989c869e1246f0a",
-    "source_tree": "f97c465a6515de6e5f631f0482186ba07cf79e8a",
-    "version": "1.9.3"
+    "source_signature": "de7037560ff13de63db1295ebec48d64440f5659fab57853e45a678e1392140f",
+    "source_tree": "238ac9f69351a19905274719f59aee50684396e3",
+    "version": "1.9.4"
   },
   "liberusoftware/analytics-core-api": {
     "path": "modules/analytics-core-api",
@@ -417,11 +417,11 @@
   },
   "liberusoftware/import-export": {
     "path": "modules/import-export",
-    "reference": "115539477f0b0eaaf39639e0032df9ccca294f1b",
+    "reference": "018d2a297bdb3edc864308f19c735391aed0ca0b",
     "repository": "https://github.com/liberusoftware/module-import-export",
-    "source_signature": "0aff3aad5fd7b03805a5c1f4064d5c92821b6241cdf022cb4d61e4f83af384d6",
-    "source_tree": "4898b88e4117a595f21270dd4fc435ac3b1fd81e",
-    "version": "1.5.4"
+    "source_signature": "6929100a29682f05b8e1d641a13468133f421001f4d76b4403425f72be14be18",
+    "source_tree": "86c30bb59b0351700119a2f62a81d7a727fa0933",
+    "version": "1.5.5"
   },
   "liberusoftware/import-export-api": {
     "path": "modules/import-export-api",
@@ -3633,11 +3633,11 @@
   },
   "liberusoftware/notifications": {
     "path": "modules/notifications",
-    "reference": "682509961c7f9cc94c86fd19081e18fa0fa9cda0",
+    "reference": "641d5c0543f6632022081f0e43654f23f1c90111",
     "repository": "https://github.com/liberusoftware/module-notifications",
-    "source_signature": "89572723f46c3cace4037eb268eb2b09f5dfe3876c2bf2c0fa16a9006813475a",
-    "source_tree": "5d583091f43b17ae931f2db0e013e349c6a9fb2c",
-    "version": "1.5.2"
+    "source_signature": "c19d01c6fd0bf3b193e34f8f9a2692c0846fa4025860fe6da567fb7140c4304d",
+    "source_tree": "c46f0a1ccbac8d85bda4d8a6255454927e8ab483",
+    "version": "1.5.3"
   },
   "liberusoftware/notifications-api": {
     "path": "modules/notifications-api",
