@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\Notifications\Notifications;
 
+use Liberu\CRM\Documents\Models\Document;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Notifications\Notification;
-use Liberu\CRM\Documents\Models\Document;
 
 class DocumentSharedNotification extends Notification implements ShouldQueue
 {

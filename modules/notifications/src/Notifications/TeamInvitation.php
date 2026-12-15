@@ -2,11 +2,11 @@
 
 namespace Liberu\Foundation\Notifications\Notifications;
 
+use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Bus\Queueable;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Notifications\Notification;
-use Liberu\Foundation\Organizations\Models\Team;
 
 class TeamInvitation extends Notification
 {

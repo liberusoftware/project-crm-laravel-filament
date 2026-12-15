@@ -2,10 +2,10 @@
 
 namespace Liberu\Foundation\Notifications\Listeners;
 
+use Liberu\Foundation\Notifications\Notifications\CRMEventNotification;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Queue\InteractsWithQueue;
 use Illuminate\Support\Str;
-use Liberu\Foundation\Notifications\Notifications\CRMEventNotification;
 
 class SendCRMEventNotification implements ShouldQueue
 {

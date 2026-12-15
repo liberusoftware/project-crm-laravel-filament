@@ -2,12 +2,13 @@
 
 namespace Liberu\Analytics\Core\Http\Controllers;
 
-use Illuminate\Contracts\View\Factory;
-use Illuminate\Contracts\View\View;
-use Illuminate\Http\Request;
+
 use Illuminate\Routing\Controller;
 use Liberu\CRM\EmailProductivity\Services\MailChimpService;
 use Liberu\CRM\SalesWorkspace\Services\ReportingService;
+use Illuminate\Contracts\View\Factory;
+use Illuminate\Contracts\View\View;
+use Illuminate\Http\Request;
 
 class ReportController extends Controller
 {

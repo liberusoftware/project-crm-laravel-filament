@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Permissions;
 
-use App\Models\Team;
+use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use DateTimeImmutable;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;

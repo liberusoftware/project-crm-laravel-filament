@@ -4,10 +4,11 @@ declare(strict_types=1);
 
 namespace Liberu\Analytics\Core\Models;
 
+
 use App\Models\User;
+use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Liberu\Foundation\Organizations\Traits\IsTenantModel;
 
 class DashboardWidget extends Model
 {

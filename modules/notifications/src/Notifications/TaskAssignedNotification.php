@@ -2,12 +2,12 @@
 
 namespace Liberu\Foundation\Notifications\Notifications;
 
+use Liberu\CRM\Activities\Models\Task;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Notifications\Notification;
 use Illuminate\Support\Carbon;
-use Liberu\CRM\Activities\Models\Task;
 
 class TaskAssignedNotification extends Notification implements ShouldQueue
 {

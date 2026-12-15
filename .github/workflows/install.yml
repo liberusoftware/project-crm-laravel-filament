@@ -56,7 +56,12 @@ jobs:
       run: cp .env.testing .env
 
     - name: Install dependencies
-      run: composer install --no-interaction
+      run: composer install --no-interaction --prefer-dist --no-scripts
+
+    - name: Restore tracked package sources
+      run: |
+        git restore --source=HEAD --worktree -- modules
+        composer dump-autoload --no-interaction --optimize
 
     - name: Generate application key
       run: php artisan key:generate

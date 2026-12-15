@@ -585,6 +585,11 @@
         "classmap": [
             "modules/*/src",
             "modules/*/database/factories"
+        ],
+        "exclude-from-classmap": [
+            "modules/organizations-teams-filament/tests/Fixtures/OrganizationUser.php",
+            "modules/organizations-teams/tests/Fixtures/OrganizationsTestStubs.php",
+            "modules/integrations/tests/Stubs.php"
         ]
     },
     "autoload-dev": {
