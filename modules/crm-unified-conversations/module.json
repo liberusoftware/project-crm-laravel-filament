@@ -2,7 +2,7 @@
   "name": "crm-unified-conversations",
   "display_name": "CRM Unified Conversations",
   "description": "Team-scoped omnichannel conversations and timeline",
-  "version": "1.0.2",
+  "version": "1.0.1",
   "category": "capability",
   "provider": "Liberu\\CRM\\UnifiedConversations\\UnifiedConversationsServiceProvider",
   "requires": {},

@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace Liberu\Foundation\AuditFilament\Admin\Resources;
 
+use Liberu\Foundation\AuditFilament\Resources\AuditLogResource\Pages\ListAuditLogs;
+use Liberu\Foundation\AuditFilament\Resources\AuditLogResource\Pages\ViewAuditLog;
+use Liberu\CRM\Core\Models\AuditLog;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\ViewAction;
 use Filament\Forms\Components\Textarea;
@@ -12,9 +15,6 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
-use Liberu\CRM\Core\Models\AuditLog;
-use Liberu\Foundation\AuditFilament\Resources\AuditLogResource\Pages\ListAuditLogs;
-use Liberu\Foundation\AuditFilament\Resources\AuditLogResource\Pages\ViewAuditLog;
 
 class AuditLogResource extends Resource
 {
