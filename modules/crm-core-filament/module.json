@@ -3,7 +3,7 @@
   "name": "crm-core-filament",
   "display_name": "CRM Core Filament",
   "description": "Filament 5 resources and actions for CRM Core.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "presentation",
   "provider": "Liberu\\CRM\\Core\\Filament\\CRMCoreFilamentServiceProvider",
   "requires": {

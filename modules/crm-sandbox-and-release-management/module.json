@@ -2,7 +2,7 @@
   "name": "crm-sandbox-and-release-management",
   "display_name": "CRM Sandbox and Release Management",
   "description": "Team-scoped configuration snapshots, test data policy, change sets, validation, promotion, rollback and comparison",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "capability",
   "provider": "Liberu\\CRM\\SandboxAndReleaseManagement\\SandboxAndReleaseManagementServiceProvider",
   "requires": {},

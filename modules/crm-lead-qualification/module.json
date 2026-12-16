@@ -2,7 +2,7 @@
   "name": "crm-lead-qualification",
   "display_name": "CRM Lead Qualification",
   "description": "Lead lifecycle, scoring, qualification rules, nurture, disqualification and conversion",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "capability",
   "provider": "Liberu\\CRM\\LeadQualification\\LeadQualificationServiceProvider",
   "requires": {

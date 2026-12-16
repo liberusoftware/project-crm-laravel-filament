@@ -2,7 +2,7 @@
   "name": "module-crm-cpq-filament",
   "display_name": "CRM CPQ Filament",
   "description": "CPQ Filament resources",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "presentation",
   "provider": "Liberu\\CRM\\CPQFilament\\CpqFilamentServiceProvider",
   "requires": {

@@ -1,6 +1,6 @@
 {
   "name": "crm-data-operations",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "display_name": "CRM Data Operations",
   "description": "CRM imports, exports, data quality, enrichment, deduplication, schedules, and exception queues.",
   "category": "capability",

@@ -2,7 +2,7 @@
   "name": "crm-segmentation",
   "display_name": "CRM Segmentation",
   "description": "Team-scoped static and dynamic audiences, nested conditions, behavioral events, attributes, exclusions, refresh and lineage",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "capability",
   "provider": "Liberu\\CRM\\Segmentation\\SegmentationServiceProvider",
   "requires": {},

@@ -2,7 +2,7 @@
   "name": "crm-scheduling",
   "display_name": "CRM Scheduling",
   "description": "Team-scoped scheduling links, availability, buffers, bookings, reminders, routing and calendar adapters",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "capability",
   "provider": "Liberu\\CRM\\Scheduling\\SchedulingServiceProvider",
   "requires": {},
