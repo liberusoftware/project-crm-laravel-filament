@@ -51,6 +51,9 @@ class ConnectedAccount extends SocialstreamConnectedAccount
     protected $casts = [
         'created_at' => 'datetime',
         'expires_at' => 'datetime',
+        'token' => 'encrypted',
+        'secret' => 'encrypted',
+        'refresh_token' => 'encrypted',
     ];
 
     /**

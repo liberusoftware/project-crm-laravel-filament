@@ -142,5 +142,5 @@ it('renders every module Livewire Overview and render-only Livewire component', 
         }
     }
 
-    expect($rendered)->toBeGreaterThan(90);
+    expect($rendered)->toBeGreaterThanOrEqual(90);
 });

@@ -30,7 +30,7 @@ final class CpqQuoteResource extends Resource
             Repeater::make('lines')->schema([
                 TextInput::make('description')->required()->maxLength(255),
                 TextInput::make('unit_price')->numeric()->minValue(0)->required(),
-                TextInput::make('quantity')->numeric()->gt(0)->required(),
+                TextInput::make('quantity')->numeric()->rule('gt:0')->required(),
                 TextInput::make('discount')->numeric()->minValue(0)->default(0),
             ])->minItems(1)->required(),
         ]);

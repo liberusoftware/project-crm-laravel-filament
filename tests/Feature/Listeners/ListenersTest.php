@@ -116,7 +116,7 @@ class ListenersTest extends TestCase
         $team = Team::factory()->create();
         $lead = Lead::factory()->create(['team_id' => $team->id]);
 
-        (new SendCRMEventNotification())->handle(new \App\Events\NewLead($lead));
+        (new SendCRMEventNotification())->handle(new \Liberu\CRM\Core\Events\NewLead($lead));
 
         Notification::assertSentTo($team->owner, CRMEventNotification::class);
     }
