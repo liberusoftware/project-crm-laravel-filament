@@ -8,7 +8,7 @@ use Liberu\Foundation\RolesPermissions\Enums\Role;
 use Liberu\CRM\CustomerSelfService\Exceptions\PortalOnboardingException;
 use Liberu\CRM\Core\Models\CrmContact as Contact;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\PortalInvitation;
+use Liberu\CRM\Core\Notifications\PortalInvitation;
 use Liberu\CRM\Core\Services\AuditLogService;
 use Filament\Facades\Filament;
 use Illuminate\Auth\Passwords\PasswordBroker;

@@ -7,7 +7,7 @@ namespace Liberu\CRM\CustomerSelfService\Actions\Portal;
 use Liberu\CRM\EmailProductivity\Models\Message;
 use Liberu\CRM\ServiceAgent\Models\Ticket;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\TicketReplyNotification;
+use Liberu\CRM\Core\Notifications\TicketReplyNotification;
 
 /**
  * Persists a staff reply to a portal-origin ticket as a Message on the thread

@@ -4,7 +4,7 @@ namespace Tests\Feature\Livewire;
 
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Liberu\Analytics\Core\Models\DashboardWidget;
+use Liberu\CRM\Core\Models\DashboardWidget;
 use Liberu\Foundation\AnalyticsCoreLivewire\Dashboard;
 use Livewire\Livewire;
 use Tests\TestCase;

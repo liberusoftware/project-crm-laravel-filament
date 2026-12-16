@@ -6,6 +6,7 @@ namespace Liberu\CRM\Telephony\Filament;
 
 use Filament\Contracts\Plugin;
 use Filament\Panel;
+use Liberu\CRM\Telephony\Filament\Resources\CallSettingResource;
 use Liberu\CRM\Telephony\Filament\Resources\TelephonyCallResource;
 use Liberu\CRM\Telephony\Filament\Resources\TelephonyNumberResource;
 use Liberu\CRM\Telephony\Filament\Resources\TelephonyQueueResource;
@@ -24,7 +25,12 @@ final class TelephonyFilamentPlugin implements Plugin
 
     public function register(Panel $panel): void
     {
-        $panel->resources([TelephonyCallResource::class, TelephonyNumberResource::class, TelephonyQueueResource::class]);
+        $panel->resources([
+            CallSettingResource::class,
+            TelephonyCallResource::class,
+            TelephonyNumberResource::class,
+            TelephonyQueueResource::class,
+        ]);
     }
 
     public function boot(Panel $panel): void {}

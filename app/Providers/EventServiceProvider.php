@@ -25,8 +25,8 @@ use Liberu\CRM\Core\Listeners\LogPasswordReset;
 use Liberu\CRM\Core\Listeners\LogSsoLogout;
 use Liberu\CRM\Core\Listeners\LogSuccessfulLogin;
 use Liberu\CRM\Core\Listeners\NotifyTeamMembers;
+use Liberu\CRM\Core\Listeners\SendCRMEventNotification;
 use Liberu\CRM\Core\Services\AuditLogService;
-use Liberu\Foundation\Notifications\Listeners\SendCRMEventNotification;
 use Liberu\Foundation\Organizations\Listeners\AssignDefaultTeamRole;
 
 class EventServiceProvider extends ServiceProvider

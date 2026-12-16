@@ -4,7 +4,7 @@ namespace Tests\Unit\Notifications;
 
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Liberu\Foundation\Notifications\Notifications\CRMEventNotification;
+use Liberu\CRM\Core\Notifications\CRMEventNotification;
 use Tests\TestCase;
 
 class CRMEventNotificationTest extends TestCase

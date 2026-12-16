@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Feature\Security;
 
+use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Crypt;
 use Liberu\Foundation\Identity\Socialstream\Models\ConnectedAccount;
@@ -15,8 +16,8 @@ class ConnectedAccountEncryptionTest extends TestCase
 
     public function test_social_tokens_are_encrypted_at_rest(): void
     {
-        // user_id is satisfied by the factory's User::factory() default.
         $account = ConnectedAccount::factory()->create([
+            'user_id' => User::factory(),
             'token' => 'plain-token-123',
             'secret' => 'plain-secret-456',
             'refresh_token' => 'plain-refresh-789',
@@ -37,7 +38,7 @@ class ConnectedAccountEncryptionTest extends TestCase
 
     public function test_null_secret_does_not_error_on_read(): void
     {
-        $account = ConnectedAccount::factory()->create(['secret' => null]);
+        $account = ConnectedAccount::factory()->create(['user_id' => User::factory(), 'secret' => null]);
 
         $this->assertNull($account->fresh()->secret);
     }

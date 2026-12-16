@@ -10,7 +10,7 @@ use Liberu\CRM\SalesWorkspace\Models\Deal;
 use Liberu\CRM\LeadCapture\Models\Lead;
 use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\CRMEventNotification;
+use Liberu\CRM\Core\Notifications\CRMEventNotification;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Notification;

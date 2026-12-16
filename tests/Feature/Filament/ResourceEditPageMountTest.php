@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature\Filament;
 
 use App\Models\User;
+use Filament\Facades\Filament;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Schema;
@@ -47,15 +48,13 @@ class ResourceEditPageMountTest extends TestCase
         $skipped = [];    // model has no factory
         $flagged = [];    // factory cannot seed a row -> model/migration drift
 
-        foreach (glob(base_path('modules/*/src/Legacy/Filament/App/Resources/*Resource.php')) ?: [] as $file) {
-            $basename = basename($file, '.php');
+        foreach (Filament::getPanel('app')->getResources() as $class) {
+            $basename = class_basename($class);
 
             // Concurrent task owns DealResource — do not touch it here.
             if ($basename === 'DealResource') {
                 continue;
             }
-
-            $class = 'App\\Filament\\App\\Resources\\'.$basename;
 
             if (! class_exists($class) || ! isset($class::getPages()['edit'])) {
                 continue;

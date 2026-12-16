@@ -27,6 +27,9 @@
     }
   },
   "require-dev": {
+    "filament/filament": "^5.11",
+    "laravel/socialite": "^5.16",
+    "liberusoftware/identity-socialstream": "^1.0",
     "liberusoftware/package-testbench": "^1.5",
     "pestphp/pest": "^5.3.3"
   },

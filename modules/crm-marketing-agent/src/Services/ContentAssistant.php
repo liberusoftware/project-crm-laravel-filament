@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\MarketingAgent\Services;
 
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
-use App\Services\Zernio\ZernioTenantService;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Validator;
+use Liberu\CRM\ChannelGateway\Services\Zernio\ZernioTenantService;
 use Liberu\CRM\MarketingResources\Services\PlatformConfiguration;
 use Liberu\CRM\MarketingResources\Services\WorkspaceAccess;
+use Liberu\Foundation\Organizations\Models\Team;
 use RuntimeException;
 
 final class ContentAssistant

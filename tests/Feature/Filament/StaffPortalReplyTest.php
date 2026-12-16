@@ -9,11 +9,11 @@ use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Notification;
+use Liberu\CRM\Core\Notifications\TicketReplyNotification;
 use Liberu\CRM\CustomerSelfService\Actions\Portal\ReplyToPortalTicket;
 use Liberu\CRM\ServiceAgent\Filament\App\Resources\TicketResource\Pages\ListTickets;
 use Liberu\CRM\ServiceAgent\Models\Ticket;
 use Liberu\CRM\ServiceAgent\Services\UnifiedHelpDeskService;
-use Liberu\Foundation\Notifications\Notifications\TicketReplyNotification;
 use Livewire\Livewire;
 use Tests\TestCase;
 

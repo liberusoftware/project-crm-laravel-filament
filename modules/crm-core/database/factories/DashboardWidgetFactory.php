@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use Liberu\Analytics\Core\Models\DashboardWidget;
+use Liberu\CRM\Core\Models\DashboardWidget;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 

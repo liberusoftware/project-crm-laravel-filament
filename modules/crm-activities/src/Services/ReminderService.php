@@ -3,7 +3,7 @@
 namespace Liberu\CRM\Activities\Services;
 
 use Liberu\CRM\Activities\Models\Task;
-use Liberu\Foundation\Notifications\Notifications\TaskReminderNotification;
+use Liberu\CRM\Core\Notifications\TaskReminderNotification;
 use Carbon\Carbon;
 use Exception;
 use Illuminate\Support\Facades\Log;

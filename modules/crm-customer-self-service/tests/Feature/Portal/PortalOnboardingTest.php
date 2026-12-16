@@ -10,7 +10,7 @@ use Liberu\CRM\Core\Filament\App\Resources\ContactResource\Pages\ListContacts;
 use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\PortalInvitation;
+use Liberu\CRM\Core\Notifications\PortalInvitation;
 use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;

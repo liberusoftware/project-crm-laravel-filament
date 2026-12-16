@@ -8,7 +8,7 @@ use Liberu\CRM\CustomerSelfService\Actions\Portal\ShareDocumentWithContact;
 use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\DocumentSharedNotification;
+use Liberu\CRM\Core\Notifications\DocumentSharedNotification;
 use Liberu\CRM\Documents\Services\DocumentService;
 use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;

@@ -9,8 +9,8 @@ use Illuminate\Support\Facades\Notification;
 use Liberu\CRM\Activities\Models\Task;
 use Liberu\CRM\Activities\Services\ReminderService;
 use Liberu\CRM\Core\Models\CrmContact as Contact;
+use Liberu\CRM\Core\Notifications\TaskReminderNotification;
 use Liberu\CRM\LeadCapture\Models\Lead;
-use Liberu\Foundation\Notifications\Notifications\TaskReminderNotification;
 use Tests\TestCase;
 
 class ReminderServiceTest extends TestCase

@@ -6,7 +6,7 @@ namespace Liberu\CRM\CustomerSelfService\Actions\Portal;
 
 use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\CRM\Documents\Models\Document;
-use Liberu\Foundation\Notifications\Notifications\DocumentSharedNotification;
+use Liberu\CRM\Core\Notifications\DocumentSharedNotification;
 use Liberu\CRM\Documents\Services\DocumentService;
 use Liberu\Foundation\Organizations\Support\PortalCustomer;
 use Illuminate\Http\UploadedFile;

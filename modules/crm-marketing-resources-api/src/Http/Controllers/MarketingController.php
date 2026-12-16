@@ -4,19 +4,19 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\MarketingResourcesApi\Http\Controllers;
 
-use Illuminate\Routing\Controller;
-use App\Models\Campaign;
-use App\Models\SocialMediaPost;
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Routing\Controller;
+use Liberu\CRM\Advertising\Models\Campaign;
 use Liberu\CRM\Advertising\Services\AdvertisingManager;
 use Liberu\CRM\AdvertisingApi\Http\Requests\CampaignOperationRequest;
 use Liberu\CRM\MarketingAgent\Services\ContentAssistant;
+use Liberu\CRM\MarketingResources\Models\SocialMediaPost;
 use Liberu\CRM\MarketingResources\Services\PostWorkflow;
 use Liberu\CRM\MarketingResources\Services\WorkspaceAccess;
 use Liberu\CRM\MarketingResourcesApi\Http\Requests\SchedulePostRequest;
+use Liberu\Foundation\Organizations\Models\Team;
 
 final class MarketingController extends Controller
 {

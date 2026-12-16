@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Actions\Fortify\CreateNewUserWithTeams;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;
@@ -11,7 +12,6 @@ use Laravel\Fortify\Fortify;
 use Liberu\CRM\Core\Http\Responses\LoginResponse;
 use Liberu\CRM\Core\Http\Responses\LogoutResponse;
 use Liberu\CRM\Core\Http\Responses\RegisterResponse;
-use Liberu\Foundation\JetstreamBridge\Actions\Fortify\CreateNewUser as CreateNewUserWithTeams;
 use Liberu\Foundation\JetstreamBridge\Actions\Fortify\ResetUserPassword;
 use Liberu\Foundation\JetstreamBridge\Actions\Fortify\UpdateUserPassword;
 use Liberu\Foundation\JetstreamBridge\Actions\Fortify\UpdateUserProfileInformation;

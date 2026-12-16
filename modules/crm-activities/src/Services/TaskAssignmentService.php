@@ -4,7 +4,7 @@ namespace Liberu\CRM\Activities\Services;
 
 use Liberu\CRM\Activities\Models\Task;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\TaskAssignedNotification;
+use Liberu\CRM\Core\Notifications\TaskAssignedNotification;
 use Illuminate\Support\Facades\Log;
 use Throwable;
 

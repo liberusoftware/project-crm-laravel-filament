@@ -22,8 +22,6 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\Schema;
-use Liberu\CRM\MarketingResources\Services\PlatformConfiguration;
-use Liberu\CRM\MarketingResources\Services\WorkspaceAccess;
 use Liberu\Foundation\ModuleManagerFilament\Pages\ModuleManagement;
 use Liberu\Foundation\Organizations\Models\Team;
 use Liberu\Foundation\RolesPermissions\Enums\Role;
@@ -95,6 +93,7 @@ it('covers AdminPanelProvider, AppPanelProvider, and PortalPanelProvider closure
         ->and($adminPanel->hasNavigation())->toBeFalse();
 
     $user = User::factory()->withPersonalTeam()->create(['email_verified_at' => now()]);
+    $this->actingAs($user);
     Filament::setTenant($user->currentTeam);
     expect($adminPanel->hasTenantMenu())->toBeTrue()
         ->and($adminPanel->hasNavigation())->toBeTrue();
@@ -103,7 +102,6 @@ it('covers AdminPanelProvider, AppPanelProvider, and PortalPanelProvider closure
     $appPanel = Filament::getPanel('app');
     Filament::setCurrentPanel($appPanel);
     Filament::setTenant(null);
-    $this->actingAs($user);
     foreach ($appPanel->getUserMenuItems() as $item) {
         if (in_array($item->getLabel(), ['Profile', 'Setup wizard', 'Team Settings'], true)) {
             expect($item->getUrl())->toContain('/app');
@@ -132,18 +130,12 @@ it('covers PanelLoginResponse redirects for admin setup, app setup, and default 
     $request = Request::create('/login', 'POST');
     $response = new PanelLoginResponse();
 
-    // Admin panel redirect to PlatformSetupWizard when setup not completed
-    $platformConfig = Mockery::mock(PlatformConfiguration::class);
-    $platformConfig->shouldReceive('settings')->andReturn(null);
-    $this->app->instance(PlatformConfiguration::class, $platformConfig);
+    // Admin panel redirect to PlatformSetupWizard when setup not completed (no platform settings row)
     Filament::setCurrentPanel(Filament::getPanel('admin'));
     $adminRedirect = $response->toResponse($request);
     expect($adminRedirect->getTargetUrl())->toContain('admin');
 
-    // App panel redirect to SetupWizard when team setup not completed and user can manage
-    $workspaceAccess = Mockery::mock(WorkspaceAccess::class);
-    $workspaceAccess->shouldReceive('canManage')->andReturn(true);
-    $this->app->instance(WorkspaceAccess::class, $workspaceAccess);
+    // App panel redirect to SetupWizard when team setup not completed and user owns the team
     Filament::setCurrentPanel(Filament::getPanel('app'));
     $appRedirect = $response->toResponse($request);
     expect($appRedirect->getTargetUrl())->toContain('app');

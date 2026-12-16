@@ -9,7 +9,7 @@ use Liberu\CRM\CustomerSelfServiceFilament\Portal\Resources\TicketResource\Pages
 use Liberu\Foundation\Organizations\Models\Team;
 use Liberu\CRM\ServiceAgent\Models\Ticket;
 use App\Models\User;
-use Liberu\Foundation\Notifications\Notifications\CRMEventNotification;
+use Liberu\CRM\Core\Notifications\CRMEventNotification;
 use Database\Seeders\RolesSeeder;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;

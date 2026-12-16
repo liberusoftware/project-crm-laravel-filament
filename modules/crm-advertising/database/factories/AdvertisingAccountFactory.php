@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use App\Models\AdvertisingAccount;
-use Liberu\Foundation\Organizations\Models\Team;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Liberu\CRM\Advertising\Models\AdvertisingAccount;
+use Liberu\Foundation\Organizations\Models\Team;
 
 class AdvertisingAccountFactory extends Factory
 {

@@ -45,6 +45,11 @@ class ContactResource extends Resource
 
     protected static ?string $model = Contact::class;
 
+    public static function permissionResource(): string
+    {
+        return 'contact';
+    }
+
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-user-group';
 
     protected static string|\UnitEnum|null $navigationGroup = 'CRM';

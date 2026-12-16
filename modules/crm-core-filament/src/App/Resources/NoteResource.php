@@ -27,6 +27,11 @@ class NoteResource extends Resource
 
     protected static ?string $model = Note::class;
 
+    public static function permissionResource(): string
+    {
+        return 'note';
+    }
+
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-rectangle-stack';
 
     protected static string|\UnitEnum|null $navigationGroup = 'CRM';

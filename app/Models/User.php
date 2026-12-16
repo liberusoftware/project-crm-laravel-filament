@@ -25,7 +25,7 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
 use Laravel\Jetstream\HasProfilePhoto;
 use Laravel\Jetstream\HasTeams;
 use Laravel\Sanctum\HasApiTokens;
-use Liberu\Analytics\Core\Models\DashboardWidget;
+use Liberu\CRM\Core\Models\DashboardWidget;
 use Liberu\CRM\TerritoriesAndOwnership\Models\Territory;
 use Liberu\Foundation\Identity\Socialstream\Contracts\ConnectedAccountOwner;
 use Liberu\Foundation\Observability\Contracts\ObservabilityActor;

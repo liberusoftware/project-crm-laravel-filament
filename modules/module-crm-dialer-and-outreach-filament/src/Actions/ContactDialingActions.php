@@ -4,8 +4,6 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\DialerAndOutreachFilament\Actions;
 
-use App\Models\Contact;
-use App\Models\Lead;
 use Filament\Actions\Action;
 use Filament\Actions\BulkAction;
 use Filament\Forms\Components\Select;
@@ -16,12 +14,14 @@ use Filament\Tables\Filters\SelectFilter;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Gate;
+use Liberu\CRM\Core\Models\CrmContact as Contact;
 use Liberu\CRM\DialerAndOutreach\Actions\QueueDialerCall;
 use Liberu\CRM\DialerAndOutreach\Actions\SetDialerListStatus;
 use Liberu\CRM\DialerAndOutreach\Actions\StartContactDialing;
 use Liberu\CRM\DialerAndOutreach\Models\DialerCall;
 use Liberu\CRM\DialerAndOutreach\Models\DialerList;
 use Liberu\CRM\DialerAndOutreach\Queries\ContactCallHistory;
+use Liberu\CRM\LeadCapture\Models\Lead;
 
 final class ContactDialingActions
 {

@@ -4,18 +4,18 @@ declare(strict_types=1);
 
 namespace Liberu\CRM\MarketingResourcesFilament\Pages;
 
-use App\Models\OAuthConfiguration;
-use Liberu\Foundation\Organizations\Models\Team;
 use App\Models\User;
-use App\Services\Zernio\ZernioTenantService;
 use Filament\Facades\Filament;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
+use Liberu\CRM\ChannelGateway\Services\Zernio\ZernioTenantService;
 use Liberu\CRM\MarketingResources\Services\DirectPostPublisher;
 use Liberu\CRM\MarketingResources\Services\PlatformConfiguration;
 use Liberu\CRM\MarketingResources\Services\WorkspaceAccess;
+use Liberu\Foundation\Integrations\Models\OAuthConfiguration;
+use Liberu\Foundation\Organizations\Models\Team;
 
 final class MarketingConnections extends Page
 {

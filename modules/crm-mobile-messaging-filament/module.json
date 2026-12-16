@@ -15,5 +15,12 @@
   ],
   "features": [
     "Campaign and delivery workspace resource"
-  ]
+  ],
+  "presentation": {
+    "filament": {
+      "app": [
+        "Liberu\\CRM\\MobileMessagingFilament\\MobileMessagingFilamentPlugin"
+      ]
+    }
+  }
 }

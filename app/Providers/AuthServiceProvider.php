@@ -7,6 +7,10 @@ namespace App\Providers;
 use App\Models\User;
 use Illuminate\Foundation\Support\Providers\AuthServiceProvider as ServiceProvider;
 use Illuminate\Support\Facades\Gate;
+use Liberu\CRM\Core\Models\CrmContact;
+use Liberu\CRM\Core\Policies\ContactPolicy;
+use Liberu\CRM\Core\Policies\LeadPolicy;
+use Liberu\CRM\LeadCapture\Models\Lead;
 use Liberu\Foundation\Organizations\Models\Team;
 use Liberu\Foundation\Organizations\Policies\TeamPolicy;
 
@@ -18,6 +22,8 @@ class AuthServiceProvider extends ServiceProvider
      * @var array<class-string, class-string>
      */
     protected $policies = [
+        CrmContact::class => ContactPolicy::class,
+        Lead::class => LeadPolicy::class,
         Team::class => TeamPolicy::class,
     ];
 

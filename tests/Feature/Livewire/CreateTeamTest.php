@@ -5,7 +5,7 @@ namespace Tests\Feature\Livewire;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Laravel\Jetstream\Events\AddingTeam;
-use Liberu\Foundation\Organizations\Livewire\CreateTeam;
+use Liberu\Foundation\OrganizationsTeamsLivewire\Livewire\CreateTeam;
 use Livewire\Livewire;
 use Tests\TestCase;
 

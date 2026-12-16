@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature\Filament;
 
 use App\Models\User;
+use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Liberu\Foundation\Organizations\Models\Team;
 use Spatie\Permission\Models\Role;
@@ -38,9 +39,7 @@ class ResourceCreatePageMountTest extends TestCase
         $failures = [];
         $covered = [];
 
-        foreach (glob(base_path('modules/*/src/Legacy/Filament/App/Resources/*Resource.php')) ?: [] as $file) {
-            $class = 'App\\Filament\\App\\Resources\\'.basename($file, '.php');
-
+        foreach (Filament::getPanel('app')->getResources() as $class) {
             if (! class_exists($class) || ! isset($class::getPages()['create'])) {
                 continue;
             }

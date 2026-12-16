@@ -6,4 +6,10 @@ namespace Liberu\CRM\MobileMessagingFilament;
 
 use Illuminate\Support\ServiceProvider;
 
-final class MobileMessagingFilamentServiceProvider extends ServiceProvider {}
+final class MobileMessagingFilamentServiceProvider extends ServiceProvider
+{
+    public function register(): void
+    {
+        $this->app->singleton(MobileMessagingFilamentPlugin::class);
+    }
+}

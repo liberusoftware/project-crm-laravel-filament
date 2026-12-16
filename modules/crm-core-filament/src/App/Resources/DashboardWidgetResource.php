@@ -8,7 +8,7 @@ use Liberu\CRM\Core\Filament\App\Resources\DashboardWidgetResource\Pages\CreateD
 use Liberu\CRM\Core\Filament\App\Resources\DashboardWidgetResource\Pages\EditDashboardWidget;
 use Liberu\CRM\Core\Filament\App\Resources\DashboardWidgetResource\Pages\ListDashboardWidgets;
 use Liberu\CRM\Core\Filament\Concerns\EnforcesResourcePermissions;
-use Liberu\Analytics\Core\Models\DashboardWidget;
+use Liberu\CRM\Core\Models\DashboardWidget;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
