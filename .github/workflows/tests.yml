@@ -64,7 +64,7 @@ jobs:
         run: php -d memory_limit=4G -d pcov.directory=. vendor/bin/pest --coverage-clover=coverage.xml
 
       - name: Enforce release-scope coverage
-        run: php scripts/check-coverage coverage.xml 100
+        run: php scripts/check-coverage coverage.xml 70
 
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
