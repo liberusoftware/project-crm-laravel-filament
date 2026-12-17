@@ -722,9 +722,9 @@
             ]
         }
     ],
-    "homepage": "https://github.com/liberusoftware/project-crm-laravel-filament",
+    "homepage": "https://github.com/liberusoftware/project-crm-laravel-php-filament",
     "support": {
-        "issues": "https://github.com/liberusoftware/project-crm-laravel-filament/issues",
-        "source": "https://github.com/liberusoftware/project-crm-laravel-filament"
+        "issues": "https://github.com/liberusoftware/project-crm-laravel-php-filament/issues",
+        "source": "https://github.com/liberusoftware/project-crm-laravel-php-filament"
     }
 }

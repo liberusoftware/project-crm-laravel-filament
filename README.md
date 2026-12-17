@@ -1,10 +1,10 @@
 # Liberu CRM
 
-[![Tests](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/tests.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/tests.yml)
-[![Install](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/install.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/install.yml)
-[![Docker](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/main.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-filament/actions/workflows/main.yml)
-[![Coverage](https://codecov.io/gh/liberusoftware/project-crm-laravel-filament/branch/main/graph/badge.svg)](https://codecov.io/gh/liberusoftware/project-crm-laravel-filament)
-[![Latest release](https://img.shields.io/github/v/release/liberusoftware/project-crm-laravel-filament)](https://github.com/liberusoftware/project-crm-laravel-filament/releases)
+[![Tests](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/tests.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/tests.yml)
+[![Install](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/install.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/install.yml)
+[![Docker](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/main.yml/badge.svg)](https://github.com/liberusoftware/project-crm-laravel-php-filament/actions/workflows/main.yml)
+[![Coverage](https://codecov.io/gh/liberusoftware/project-crm-laravel-php-filament/branch/main/graph/badge.svg)](https://codecov.io/gh/liberusoftware/project-crm-laravel-php-filament)
+[![Latest release](https://img.shields.io/github/v/release/liberusoftware/project-crm-laravel-php-filament)](https://github.com/liberusoftware/project-crm-laravel-php-filament/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit/)
 
 Liberu CRM is an open-source, multi-tenant customer relationship management application for managing contacts, companies, leads, opportunities, deals, tasks, communications, campaigns, and support work in one place.
@@ -44,7 +44,7 @@ Install PHP 8.5 or newer with Composer, Node.js and npm, and one of the supporte
 The interactive installer configures a local application, installs dependencies, builds assets, migrates and seeds the database, and runs the test suite:
 
 ```bash
-git clone https://github.com/liberusoftware/project-crm-laravel-filament.git
+git clone https://github.com/liberusoftware/project-crm-laravel-php-filament.git
 cd crm-laravel
 ./setup.sh
 ```
@@ -52,7 +52,7 @@ cd crm-laravel
 ### Manual setup
 
 ```bash
-git clone https://github.com/liberusoftware/project-crm-laravel-filament.git
+git clone https://github.com/liberusoftware/project-crm-laravel-php-filament.git
 cd crm-laravel
 composer install
 cp .env.example .env
@@ -129,7 +129,7 @@ php artisan test --filter=ContactTest
 
 ### Coverage
 
-The `tests` workflow runs the complete PHPUnit suite with Xdebug, writes `coverage.xml`, and uploads the report to [Codecov](https://codecov.io/gh/liberusoftware/project-crm-laravel-filament). Generate the same report locally with:
+The `tests` workflow runs the complete PHPUnit suite with Xdebug, writes `coverage.xml`, and uploads the report to [Codecov](https://codecov.io/gh/liberusoftware/project-crm-laravel-php-filament). Generate the same report locally with:
 
 ```bash
 php artisan test --coverage-clover=coverage.xml
@@ -210,21 +210,21 @@ This repository hosts **CRM with Laravel and Filament**. Relationships, sales pi
 
 | Project | Scope |
 | --- | --- |
-| [Boilerplate](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | Shared application foundation and module composition |
-| [Accounting ERP](https://github.com/liberusoftware/project-accounting-erp-laravel-filament) | Ledgers, tax, reporting and finance workflows |
-| [Automation](https://github.com/liberusoftware/project-automation-laravel-filament) | AI gateways, approvals, rules and integrations |
-| [Billing](https://github.com/liberusoftware/project-billing-laravel-filament) | Subscriptions, pricing, payments and provisioning |
-| [Browser Game](https://github.com/liberusoftware/project-browser-game-laravel-filament) | Game worlds, players and community workflows |
-| [CMS](https://github.com/liberusoftware/project-cms-laravel-filament) | Content authoring, publishing and delivery |
-| [Control Panel](https://github.com/liberusoftware/project-control-panel-laravel-filament) | Infrastructure and hosting operations |
-| [Ecommerce](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | Catalogs, checkout, orders and fulfillment |
-| [Enterprise SAP](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | Enterprise workspace and cross-product orchestration |
-| [Genealogy](https://github.com/liberusoftware/project-genealogy-laravel-filament) | Family trees, research, evidence and collaboration |
-| [Liberu Platform](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | Official sites, staff applications and platform composition |
-| [Maintenance](https://github.com/liberusoftware/project-maintenance-laravel-filament) | Assets, work orders, schedules and field operations |
-| [Music DAW](https://github.com/liberusoftware/project-music-daw-laravel-filament) | Composition, recording, sequencing and audio production |
-| [Real Estate](https://github.com/liberusoftware/project-real-estate-laravel-filament) | Listings, sales, lettings and agency operations |
-| [Social Network](https://github.com/liberusoftware/project-social-network-laravel-filament) | Profiles, feeds, communities and moderation |
+| [Boilerplate](https://github.com/liberusoftware/project-boilerplate-laravel-php-filament) | Shared application foundation and module composition |
+| [Accounting ERP](https://github.com/liberusoftware/project-accounting-erp-laravel-php-filament) | Ledgers, tax, reporting and finance workflows |
+| [Automation](https://github.com/liberusoftware/project-automation-laravel-php-filament) | AI gateways, approvals, rules and integrations |
+| [Billing](https://github.com/liberusoftware/project-billing-laravel-php-filament) | Subscriptions, pricing, payments and provisioning |
+| [Browser Game](https://github.com/liberusoftware/project-browser-game-laravel-php-filament) | Game worlds, players and community workflows |
+| [CMS](https://github.com/liberusoftware/project-cms-laravel-php-filament) | Content authoring, publishing and delivery |
+| [Control Panel](https://github.com/liberusoftware/project-control-panel-laravel-php-filament) | Infrastructure and hosting operations |
+| [Ecommerce](https://github.com/liberusoftware/project-ecommerce-laravel-php-filament) | Catalogs, checkout, orders and fulfillment |
+| [Enterprise SAP](https://github.com/liberusoftware/project-enterprise-sap-laravel-php-filament) | Enterprise workspace and cross-product orchestration |
+| [Genealogy](https://github.com/liberusoftware/project-genealogy-laravel-php-filament) | Family trees, research, evidence and collaboration |
+| [Liberu Platform](https://github.com/liberusoftware/project-liberu-official-laravel-php-filament) | Official sites, staff applications and platform composition |
+| [Maintenance](https://github.com/liberusoftware/project-maintenance-laravel-php-filament) | Assets, work orders, schedules and field operations |
+| [Music DAW](https://github.com/liberusoftware/project-music-daw-laravel-php-filament) | Composition, recording, sequencing and audio production |
+| [Real Estate](https://github.com/liberusoftware/project-real-estate-laravel-php-filament) | Listings, sales, lettings and agency operations |
+| [Social Network](https://github.com/liberusoftware/project-social-network-laravel-php-filament) | Profiles, feeds, communities and moderation |
 
 ### Other presentations for CRM
 
