@@ -2606,16 +2606,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
@@ -2714,7 +2714,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -2730,7 +2730,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:25:19+00:00"
+            "time": "2026-12-17T00:46:39+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -4392,16 +4392,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.13",
+            "version": "2.10.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99"
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3c3d4c57b257654f0d582cc06585717b8bd1dd99",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
                 "shasum": ""
             },
             "require": {
@@ -4491,7 +4491,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T03:04:03+00:00"
+            "time": "2026-12-17T13:36:52+00:00"
         },
         {
             "name": "league/config",
@@ -7716,16 +7716,16 @@
         },
         {
             "name": "liberusoftware/import-export",
-            "version": "1.5.4",
+            "version": "1.5.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-import-export.git",
-                "reference": "115539477f0b0eaaf39639e0032df9ccca294f1b"
+                "reference": "2f9947aae95d869e2da30b34a73152eb2c51d5c0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-import-export/zipball/115539477f0b0eaaf39639e0032df9ccca294f1b",
-                "reference": "115539477f0b0eaaf39639e0032df9ccca294f1b",
+                "url": "https://api.github.com/repos/liberusoftware/module-import-export/zipball/2f9947aae95d869e2da30b34a73152eb2c51d5c0",
+                "reference": "2f9947aae95d869e2da30b34a73152eb2c51d5c0",
                 "shasum": ""
             },
             "require": {
@@ -7756,9 +7756,9 @@
             "description": "Versioned transfer schemas, mapping, dry runs, validation, queued progress, reports, and retention.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-import-export/issues",
-                "source": "https://github.com/liberusoftware/module-import-export/tree/v1.5.4"
+                "source": "https://github.com/liberusoftware/module-import-export/tree/v1.5.6"
             },
-            "time": "2026-11-25T13:24:54+00:00"
+            "time": "2026-12-16T18:48:14+00:00"
         },
         {
             "name": "liberusoftware/import-export-api",
@@ -7811,16 +7811,16 @@
         },
         {
             "name": "liberusoftware/import-export-filament",
-            "version": "1.0.7",
+            "version": "1.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-import-export-filament.git",
-                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a"
+                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
-                "reference": "d32a1027255d503d65cc66d7b21aea4bc1aceb6a",
+                "url": "https://api.github.com/repos/liberusoftware/module-import-export-filament/zipball/8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
+                "reference": "8c0f291bae443cbd9ddc7df83e2ec7b14988387c",
                 "shasum": ""
             },
             "require": {
@@ -7853,9 +7853,9 @@
             "description": "Import and Export filament presentation adapter.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-import-export-filament/issues",
-                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.7"
+                "source": "https://github.com/liberusoftware/module-import-export-filament/tree/v1.0.8"
             },
-            "time": "2026-11-25T13:28:28+00:00"
+            "time": "2026-12-14T12:40:20+00:00"
         },
         {
             "name": "liberusoftware/import-export-livewire",
@@ -24901,16 +24901,16 @@
         },
         {
             "name": "liberusoftware/module-manager",
-            "version": "1.10.2",
+            "version": "1.10.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-manager.git",
-                "reference": "8451fdf2eb0764c1d3ae341945a2a8f5592df9af"
+                "reference": "124a79ac695c8ab46f8bf772454bfffc06c992f7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-module-manager/zipball/8451fdf2eb0764c1d3ae341945a2a8f5592df9af",
-                "reference": "8451fdf2eb0764c1d3ae341945a2a8f5592df9af",
+                "url": "https://api.github.com/repos/liberusoftware/module-module-manager/zipball/124a79ac695c8ab46f8bf772454bfffc06c992f7",
+                "reference": "124a79ac695c8ab46f8bf772454bfffc06c992f7",
                 "shasum": ""
             },
             "require": {
@@ -24942,9 +24942,9 @@
             "description": "Deterministic manifest discovery and runtime enablement for Liberu modules.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-module-manager/issues",
-                "source": "https://github.com/liberusoftware/module-module-manager/tree/v1.10.2"
+                "source": "https://github.com/liberusoftware/module-module-manager/tree/v1.10.5"
             },
-            "time": "2026-11-22T12:02:29+00:00"
+            "time": "2026-12-15T15:16:34+00:00"
         },
         {
             "name": "liberusoftware/module-manager-api",
