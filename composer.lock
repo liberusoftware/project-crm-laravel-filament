@@ -23033,16 +23033,16 @@
         },
         {
             "name": "liberusoftware/module-crm-service-agent-api",
-            "version": "v1.1.1",
+            "version": "v1.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-crm-service-agent-api.git",
-                "reference": "e62e43d9b7930a12548dc738e7a3ed71147a5bd2"
+                "reference": "9b2d0a5065da8c3fb725d28ec391f6f6e9b15305"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-crm-service-agent-api/zipball/e62e43d9b7930a12548dc738e7a3ed71147a5bd2",
-                "reference": "e62e43d9b7930a12548dc738e7a3ed71147a5bd2",
+                "url": "https://api.github.com/repos/liberusoftware/module-crm-service-agent-api/zipball/9b2d0a5065da8c3fb725d28ec391f6f6e9b15305",
+                "reference": "9b2d0a5065da8c3fb725d28ec391f6f6e9b15305",
                 "shasum": ""
             },
             "require": {
@@ -23071,9 +23071,9 @@
             "description": "HTTP API for service agent cases, knowledge, tools and reviews",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-crm-service-agent-api/issues",
-                "source": "https://github.com/liberusoftware/module-crm-service-agent-api/tree/v1.1.1"
+                "source": "https://github.com/liberusoftware/module-crm-service-agent-api/tree/v1.1.2"
             },
-            "time": "2026-11-25T14:30:41+00:00"
+            "time": "2026-12-14T12:43:52+00:00"
         },
         {
             "name": "liberusoftware/module-crm-service-agent-filament",
