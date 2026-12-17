@@ -14625,16 +14625,16 @@
         },
         {
             "name": "liberusoftware/module-crm-dialer-and-outreach",
-            "version": "v1.2.1",
+            "version": "v1.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-crm-dialer-and-outreach.git",
-                "reference": "60a382bdbf8a255cf6ee0036e3863c1edca6a35c"
+                "reference": "977b0efbb75f92e8d54dfb1d63f603a053f18ab2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-crm-dialer-and-outreach/zipball/60a382bdbf8a255cf6ee0036e3863c1edca6a35c",
-                "reference": "60a382bdbf8a255cf6ee0036e3863c1edca6a35c",
+                "url": "https://api.github.com/repos/liberusoftware/module-crm-dialer-and-outreach/zipball/977b0efbb75f92e8d54dfb1d63f603a053f18ab2",
+                "reference": "977b0efbb75f92e8d54dfb1d63f603a053f18ab2",
                 "shasum": ""
             },
             "type": "liberu-module",
@@ -14660,9 +14660,9 @@
             "description": "Dialing lists, scripts, outcomes and compliance controls",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-crm-dialer-and-outreach/issues",
-                "source": "https://github.com/liberusoftware/module-crm-dialer-and-outreach/tree/v1.2.1"
+                "source": "https://github.com/liberusoftware/module-crm-dialer-and-outreach/tree/v1.2.2"
             },
-            "time": "2026-11-25T13:33:11+00:00"
+            "time": "2026-12-14T12:43:15+00:00"
         },
         {
             "name": "liberusoftware/module-crm-dialer-and-outreach-api",
